@@ -1,0 +1,20 @@
+# Managed by splieth/repo-manager, don't edit.
+# repoman generates the list below from the manifests in this repo.
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directories:
+      - "/"
+    schedule:
+      interval: weekly
+    groups:
+      bundler:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directories:
+      - "/"
+    schedule:
+      interval: weekly
+    groups:
+      github-actions:
+        update-types: [minor, patch]
